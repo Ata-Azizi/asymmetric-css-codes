@@ -1,7 +1,7 @@
 # Asymmetric CSS codes and transversal logical gates
 
 > [!NOTE]
-> Code rewritten and cleaned up in December 2026. AI assistance was used for code cleanup, debugging, and refinement of the notebook's Markdown documentation.
+> Code rewritten and cleaned up in December 2026. AI assistance was used for debugging, and refinement of the notebook's Markdown documentation.
 
 For cat qubits phase flips dominate (see [cat-qubit-noise-bias](https://github.com/Ata-Azizi/cat-qubit-noise-bias)), so an outer code should spend more distance on $Z$ errors than on $X$ errors. This notebook builds a small GF(2) toolkit for CSS codes, computes the two distances $d_X$ and $d_Z$, compares a square and an asymmetric code under biased noise, and checks transversal Clifford gates and fault propagation.
 
